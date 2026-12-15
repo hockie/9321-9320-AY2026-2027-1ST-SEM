@@ -65,6 +65,58 @@ git add students/your_student_id_number/activity-01/
 git commit -m "feat(activity-01): Flutter Installation and Setup in VS Code"
 git push -u origin student/your_student_id_number
 ```
+3. Directory Structure
+```bash
+IPT-9321-AY2026-2027-1STSEM/
+│
+├── README.md
+├── .gitignore
+│
+├── .github/
+│   └── workflows/
+│       ├── activity-validation.yml
+│       └── semester-validation.yml
+│
+├── classroom/
+│   ├── roster.csv
+│   ├── activities/
+│   │   ├── activity-01.json
+│   │   ├── activity-02.json
+│   │   └── activity-03.json
+│   └── rubrics/
+│       ├── activity-01-rubric.md
+│       └── activity-02-rubric.md
+│
+├── assignments/
+│   ├── activity-01/
+│   │   ├── README.md
+│   │   └── starter/
+│   ├── activity-02/
+│   │   ├── README.md
+│   │   └── starter/
+│   └── activity-03/
+│       ├── README.md
+│       └── starter/
+│
+├── students/
+│   ├── 9321-001/
+│   │   ├── profile.json
+│   │   ├── activity-01/
+│   │   │   ├── README.md
+│   │   │   ├── src/
+│   │   │   └── screenshots/
+│   │   ├── activity-02/
+│   │   └── activity-03/
+│   ├── 9321-002/
+│   │   ├── profile.json
+│   │   ├── activity-01/
+│   │   └── activity-02/
+│   └── 9321-003/
+│       └── activity-01/
+│
+└── results/
+    └── README.md
+```
 
 ## Contributing
 
