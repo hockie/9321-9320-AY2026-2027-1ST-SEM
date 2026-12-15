@@ -60,9 +60,9 @@ Directories and naming conventions may vary based on instructor requirements.
 
 2. Start or continue an activity.
    # Work inside students/your_student_id_number/activity-01/
-   git add students/your_student_id_number/activity-01/
-   git commit -m "feat(activity-01): Flutter Installation and Setup in VS Code"
-   git push -u origin student/your_student_id_number
+git add students/your_student_id_number/activity-01/
+git commit -m "feat(activity-01): Flutter Installation and Setup in VS Code"
+git push -u origin student/your_student_id_number
 
 ## Contributing
 
