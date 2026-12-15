@@ -31,16 +31,38 @@ The repository structure will be expanded as course work is added. A typical lay
 
 Directories and naming conventions may vary based on instructor requirements.
 
-## Getting Started
+#EXAMPLE Sample Student README
+# Activity 01 – Dart Fundamentals
+
+## Student Information
+- Student ID: 9321-001
+- Name: [Full Name]
+- Section: 9321-9320
+- Course: Integrated Programming and Technologies
+
+## Activity Information
+- Activity: 01
+- Title: Dart Fundamentals
+- Submission date: YYYY-MM-DD
+
+
+
+
+## GIT COMMANDS
 
 1. Clone the repository:
 
    ```bash
    git clone https://github.com/hockie/9321-9320-AY2026-2027-1ST-SEM.git
    cd 9321-9320-AY2026-2027-1ST-SEM
+   git switch -c student/your_student_id_number
    ```
 
-2. Check the relevant course directory for assignment-specific setup and run instructions.
+2. Start or continue an activity.
+   # Work inside students/your_student_id_number/activity-01/
+   git add students/your_student_id_number/activity-01/
+   git commit -m "feat(activity-01): Flutter Installation and Setup in VS Code"
+   git push -u origin student/your_student_id_number
 
 ## Contributing
 
