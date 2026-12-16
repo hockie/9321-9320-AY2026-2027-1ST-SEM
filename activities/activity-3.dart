@@ -3,7 +3,7 @@ void main() {
   int age = 20;
   String course = "BSIT-GD";
   String yearLevel = "2nd Year";
-  String university = "University of Perpetual Help - Molino";
+  String university = "University of Perpetual Help DALTA - Molino";
 
   print("===== STUDENT INFORMATION =====");
   print("Name: $studentName");
