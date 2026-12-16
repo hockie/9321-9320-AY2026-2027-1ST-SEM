@@ -35,15 +35,15 @@ Directories and naming conventions may vary based on instructor requirements.
 # Activity 01 – Dart Fundamentals
 
 ## Student Information
-- Student ID: 9321-001
-- Name: [Full Name]
+- Student ID: 25-0873-849
+- Name: Grant James D. Bue
 - Section: 9321-9320
 - Course: Integrated Programming and Technologies
 
 ## Activity Information
-- Activity: 01
+- Activity: 03
 - Title: Dart Fundamentals
-- Submission date: YYYY-MM-DD
+- Submission date: 2026-12-16
 
 
 
