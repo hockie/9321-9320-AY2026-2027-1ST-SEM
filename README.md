@@ -1,3 +1,6 @@
+**Name:** Prince Ram Roydlikent F. Igna  
+**Student Number:** 25-2033-379
+
 # 9321-9320: Integrated Programming and Technologies
 
 This repository contains coursework, exercises, and practical software projects for **Integrated Programming and Technologies** for **Academic Year 2026-2027, 1st Semester**.
