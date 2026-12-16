@@ -127,3 +127,5 @@ Course submissions should follow the requirements supplied by the instructor, in
 - Complete and readable source code
 - Required documentation
 - No credentials, private keys, or other sensitive information
+
+# Emmanuel Andre B. Moral
