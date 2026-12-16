@@ -1,7 +1,54 @@
+import os
 import re
 import subprocess
 import sys
+from html import unescape
 from pathlib import Path
+
+
+def readme_student_name() -> str | None:
+    exists = subprocess.run(
+        ["git", "cat-file", "-e", "HEAD:README.md"],
+        capture_output=True,
+        check=False,
+    )
+    if exists.returncode:
+        return None
+
+    result = subprocess.run(
+        ["git", "show", "HEAD:README.md"],
+        capture_output=True,
+        check=True,
+    )
+    content = result.stdout
+    if content.startswith((b"\xff\xfe", b"\xfe\xff")):
+        text = content.decode("utf-16")
+    else:
+        text = content.decode("utf-8-sig", errors="replace")
+
+    candidates = []
+    for line in text.splitlines():
+        name_field = re.search(r"\bname\s*:\s*(.+)", line, re.IGNORECASE)
+        heading = re.search(r"<h1[^>]*>(.*?)</h1>", line, re.IGNORECASE)
+        if name_field:
+            candidates.append(name_field.group(1))
+        if heading:
+            candidates.append(heading.group(1))
+    if not candidates:
+        candidates.extend(line.strip() for line in text.splitlines()[:3])
+
+    rejected = {"activity", "create", "example", "full", "name", "readme", "sample", "student"}
+    for candidate in candidates:
+        candidate = unescape(re.sub(r"<[^>]*>", " ", candidate))
+        candidate = re.sub(r"[*_`#]", "", candidate).strip()
+        candidate = re.sub(r"\s+\d{4}-\d{4}(?:-\d{3})?\s*$", "", candidate)
+        if not candidate or "[" in candidate or "]" in candidate or ".md" in candidate.lower():
+            continue
+        words = re.findall(r"[A-Za-z]+(?:[-'][A-Za-z]+)*|[A-Za-z]\.", candidate)
+        normalized = [word.rstrip(".").lower() for word in words]
+        if len(words) >= 2 and not rejected.intersection(normalized):
+            return candidate.strip(" -*_`")
+    return None
 
 
 def run_dart(path: Path) -> tuple[bool, str]:
@@ -81,10 +128,28 @@ def find_activity_files(files: list[str], activity: str) -> list[Path]:
 
 
 def main() -> int:
+    branch_name = subprocess.run(
+        ["git", "branch", "--show-current"],
+        capture_output=True,
+        text=True,
+        check=True,
+    ).stdout.strip()
+    if os.environ.get("GITHUB_REF_NAME") == "main" or branch_name == "main":
+        print("The main branch is excluded from grading.", file=sys.stderr)
+        return 1
+
     student_id = sys.argv[1]
     files = changed_files()
     total = 0
     sections = []
+    student_name = readme_student_name()
+    if student_name:
+        total += 20
+        readme_feedback = [f"README.md includes a student name: **{student_name}**."]
+    else:
+        readme_feedback = [
+            "README.md is missing or does not include a recognizable complete student name."
+        ]
 
     for activity, scorer in (
         ("3", score_activity_3),
@@ -116,7 +181,10 @@ def main() -> int:
         f"# Automatic Dart Activity Grading",
         "",
         f"**Student:** `{student_id}`",
-        f"**Score:** **{total}/100**",
+        f"**Score:** **{total}/120**",
+        "",
+        "## README.md student name: {}/20".format(20 if student_name else 0),
+        *[f"- {item}" for item in readme_feedback],
         "",
     ]
     for activity, score, feedback in sections:
