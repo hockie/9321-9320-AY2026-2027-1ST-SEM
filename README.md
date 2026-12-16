@@ -42,7 +42,7 @@ Directories and naming conventions may vary based on instructor requirements.
 
 ## Activity Information
 - Activity: Assignment 02
-- Title: Setup Git Classroom Management System
+- Title: DART
 - Submission date: 16/12/2026
 
 
