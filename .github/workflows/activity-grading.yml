@@ -8,7 +8,7 @@ on:
       - "molos/**"
 
 permissions:
-  contents: read
+  contents: write
   issues: write
 
 jobs:
@@ -24,7 +24,7 @@ jobs:
         run: git fetch origin main:refs/remotes/origin/main
 
       - name: Set up Dart
-        uses: dart-lang/setup-dart@v2
+        uses: dart-lang/setup-dart@v1
 
       - name: Identify student and grade activities
         env:
