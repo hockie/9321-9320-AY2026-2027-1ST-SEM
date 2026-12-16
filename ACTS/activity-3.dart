@@ -1,5 +1,5 @@
 void main() {
-  String name = "Juan Dela Cruz";
+  String name = "Marius Ryzer C. Obnial";
   int age = 20;
   String course = "BSIT";
   String yearLevel = "2nd Year";
