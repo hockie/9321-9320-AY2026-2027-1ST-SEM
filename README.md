@@ -36,14 +36,14 @@ Directories and naming conventions may vary based on instructor requirements.
 
 ## Student Information
 - Student ID: 9321-001
-- Name: [Full Name]
+- Name: Kavin Karl C. Molos
 - Section: 9321-9320
 - Course: Integrated Programming and Technologies
 
 ## Activity Information
-- Activity: 01
-- Title: Dart Fundamentals
-- Submission date: YYYY-MM-DD
+- Activity: Assignment 02
+- Title: Setup Git Classroom Management System
+- Submission date: 16/12/2026
 
 
 
