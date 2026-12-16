@@ -157,7 +157,15 @@ def main() -> int:
     ):
         activity_files = find_activity_files(files, activity)
         if not activity_files:
-            sections.append((activity, 0, ["No matching Dart submission file was modified."]))
+            sections.append(
+                (
+                    activity,
+                    0,
+                    [
+                        "No Dart file matching the grader's activity filename pattern was found in the branch diff."
+                    ],
+                )
+            )
             continue
 
         file_scores = []
