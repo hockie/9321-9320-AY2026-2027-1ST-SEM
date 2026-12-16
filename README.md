@@ -2,6 +2,10 @@
 
 This repository contains coursework, exercises, and practical software projects for **Integrated Programming and Technologies** for **Academic Year 2026-2027, 1st Semester**.
 
+## Student
+
+- **Name:** John Matthew Tanchingco
+
 ## Course Overview
 
 Integrated Programming and Technologies explores programming concepts and modern technologies through the development of practical software solutions. The course covers:
