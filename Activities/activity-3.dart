@@ -1,10 +1,14 @@
-void main () {
-    var a = 30;
-    var b = 40;
-    print("if-else statement");
-    if (a>b) {
-        print("a is greater than y");
-    } else {
-        print ("b is greater than x");
-    };
+void main() {
+  String studentName = 'Zach Aeon R. Zubiri';
+  int age = 19;
+  String course = 'BSIT';
+  String yearLevel = '2nd Year';
+  String university = 'University of Perpetual Help';
+
+  print('===== STUDENT INFORMATION =====');
+  print('Name: $studentName');
+  print('Age: $age');
+  print('Course: $course');
+  print('Year Level: $yearLevel');
+  print('University: $university');
 }
