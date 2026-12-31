@@ -46,6 +46,8 @@ Directories and naming conventions may vary based on instructor requirements.
 - Title: Dart Fundamentals
 - Submission date: YYYY-MM-DD
 
+## READ dart_activities.md for more information on Dart programming activities. https://github.com/hockie/9321-9320-AY2026-2027-1ST-SEM/blob/main/dart_activities.md
+
 ## Grades can be viewed in the grading-results.md file with student grades for each activity.
 
 
