@@ -13,6 +13,8 @@ Integrated Programming and Technologies explores programming concepts and modern
 - Emerging technologies
 - Problem-solving and real-world software projects
 
+## READ DART_ACTIVITIES.md
+
 ## Repository Purpose
 
 Use this repository to organize course activities and submissions. Depending on the assignment, work may include source code, documentation, configuration files, database scripts, test files, and project reports.
@@ -23,7 +25,7 @@ The repository structure will be expanded as course work is added. A typical lay
 
 ```text
 .
-├── exercises/
+├── activities/
 ├── projects/
 ├── assignments/
 └── resources/
@@ -35,13 +37,13 @@ Directories and naming conventions may vary based on instructor requirements.
 # Activity 01 – Dart Fundamentals
 
 ## Student Information
-- Student ID: 9321-001
+- Student ID: 00-9321-001
 - Name: [Full Name]
 - Section: 9321-9320
 - Course: Integrated Programming and Technologies
 
 ## Activity Information
-- Activity: 01
+- Activity: activity-1
 - Title: Dart Fundamentals
 - Submission date: YYYY-MM-DD
 
@@ -61,8 +63,8 @@ Directories and naming conventions may vary based on instructor requirements.
 2. Start or continue an activity.
    ## Work inside students/your_student_id_number/activity-01/
 ```bash
-git add students/your_student_id_number/activity-01/
-git commit -m "feat(activity-01): Flutter Installation and Setup in VS Code"
+git add students/your_student_id_number/activity-1/
+git commit -m "feat(activity-1): Flutter Installation and Setup in VS Code"
 git push -u origin student/your_student_id_number
 ```
 3. Directory Structure
@@ -80,39 +82,39 @@ IPT-9321-AY2026-2027-1STSEM/
 ├── classroom/
 │   ├── roster.csv
 │   ├── activities/
-│   │   ├── activity-01.json
-│   │   ├── activity-02.json
-│   │   └── activity-03.json
+│   │   ├── activity-1.json
+│   │   ├── activity-2.json
+│   │   └── activity-3.json
 │   └── rubrics/
-│       ├── activity-01-rubric.md
-│       └── activity-02-rubric.md
+│       ├── activity-1-rubric.md
+│       └── activity-2-rubric.md
 │
 ├── assignments/
-│   ├── activity-01/
+│   ├── activity-1/
 │   │   ├── README.md
 │   │   └── starter/
-│   ├── activity-02/
+│   ├── activity-2/
 │   │   ├── README.md
 │   │   └── starter/
-│   └── activity-03/
+│   └── activity-3/
 │       ├── README.md
 │       └── starter/
 │
 ├── students/
-│   ├── 9321-001/
+│   ├── 00-9321-001/
 │   │   ├── profile.json
-│   │   ├── activity-01/
+│   │   ├── activity-1/
 │   │   │   ├── README.md
 │   │   │   ├── src/
 │   │   │   └── screenshots/
-│   │   ├── activity-02/
-│   │   └── activity-03/
-│   ├── 9321-002/
+│   │   ├── activity-2/
+│   │   └── activity-3/
+│   ├── 00-9321-002/
 │   │   ├── profile.json
-│   │   ├── activity-01/
-│   │   └── activity-02/
-│   └── 9321-003/
-│       └── activity-01/
+│   │   ├── activity-1/
+│   │   └── activity-2/
+│   └── 00-9321-003/
+│       └── activity-1/
 │
 └── results/
     └── README.md

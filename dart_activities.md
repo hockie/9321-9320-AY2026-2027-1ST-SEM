@@ -1,14 +1,14 @@
-DART PROGRAMMING ACTIVITY
+#DART PROGRAMMING ACTIVITY
 
-Course: Integrated Programming and Technologies
+##Course: Integrated Programming and Technologies
 
-Topic: Dart Programming Fundamentals
+##Topic: Dart Programming Fundamentals
 
-Target Students: 2nd Year BSCS / BSIT
+##Target Students: 2nd Year BSCS / BSIT
 
-Activity Type: Hands-on Laboratory Activity
+##Activity Type: Hands-on Laboratory Activity
 
-I. Learning Objectives
+###I. Learning Objectives
 
 At the end of this activity, students should be able to:
 
@@ -24,7 +24,7 @@ At the end of this activity, students should be able to:
 
 •	Manipulate Lists and Maps in Dart.
 
-II. Development Environment
+###II. Development Environment
 
 Use any of the following development environments:
 
@@ -34,9 +34,9 @@ Use any of the following development environments:
 
 •	Flutter SDK (the Dart SDK is included)
 
-III. Programming Exercises
+###III. Programming Activities
 
-Exercise 3: Personal Information System
+activity-3: Personal Information System
 
 Create a Dart program that displays the following information:
 
@@ -72,7 +72,7 @@ Year Level: 2nd Year
 
 University: University of Perpetual Help
 
-Exercise 4:
+activity-4:
 
 Create a program to determine whether a given integer is even or odd using for loop and if statement.
 
@@ -88,7 +88,7 @@ for(var x=0;x< num.length; x++){
 
 }
 
-Exercise 5: Simple Calculator
+activity-5: Simple Calculator
 
 Create a calculator that accepts two numbers and performs the following operations:
 
@@ -110,7 +110,7 @@ Requirements:
 
 •	Display the calculated results.
 
-Exercise 6: Grade Classification System
+activity-6: Grade Classification System
 
 Create a program that accepts a student's numerical grade and determines the corresponding remark.
 
@@ -132,7 +132,7 @@ Requirements:
 
 •	Validate grades outside the range of 0–100.
 
-Exercise 7: Number Analysis
+activity-7: Number Analysis
 
 Create a program that displays numbers from 1 to 100.
 
@@ -146,7 +146,7 @@ Requirements:
 
 •	Count how many even and odd numbers exist.
 
-Exercise 8: Multiplication Table Generator
+activity-8: Multiplication Table Generator
 
 Create a Dart program that generates a multiplication table based on a number entered by the user.
 
@@ -178,7 +178,7 @@ Requirements:
 
 •	Apply arithmetic operations.
 
-Exercise 9: List Management System
+activity-9: List Management System
 
 Create a program that manages a list of student names.
 
@@ -196,7 +196,7 @@ Requirements:
 
 •	Display the total number of students.
 
-Exercise 10: Student Record Using Map
+activity-10: Student Record Using Map
 
 Create a student record using Dart's Map data structure.
 
@@ -226,7 +226,7 @@ Requirements:
 
 •	Display the updated record.
 
-Exercise 11: Function-Based Calculator
+activity-11: Function-Based Calculator
 
 Create a calculator using separate functions.
 
@@ -308,13 +308,13 @@ Enter your choice:
 
 V. Submission Requirements
 
-7\.	Create a folder named Dart-Programming-Activity.
+7\.	Create a folder named Activities.
 
-8\.	Create a separate .dart file for each exercise.
+8\.	Create a separate .dart file for each activities, e.g. activity-1.dart, activity-2.dart, etc.
 
-9\.	Include screenshots of the program source code and execution output.
+9\.	Include all files if necessary.
 
-10\.	Submit all source code files.
+10\.	Push all source code files.
 
 11\.	Ensure that all programs execute without errors.
 
@@ -350,7 +350,7 @@ VII. Reflection Questions
 
 Instructor's Note
 
-Complete Exercises 1–8 before proceeding to the Challenge Activity. The challenge serves as preparation for developing Flutter applications because it introduces data structures, functions, program flow, and input processing.
+Complete Activities 1–8 before proceeding to the Challenge Activity. The challenge serves as preparation for developing Flutter applications because it introduces data structures, functions, program flow, and input processing.
 
 
 
