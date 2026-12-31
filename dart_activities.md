@@ -1,14 +1,14 @@
-#DART PROGRAMMING ACTIVITY
+# DART PROGRAMMING ACTIVITY
 
-##Course: Integrated Programming and Technologies
+## Course: Integrated Programming and Technologies
 
-##Topic: Dart Programming Fundamentals
+## Topic: Dart Programming Fundamentals
 
-##Target Students: 2nd Year BSCS / BSIT
+## Target Students: 2nd Year BSCS / BSIT
 
-##Activity Type: Hands-on Laboratory Activity
+## Activity Type: Hands-on Laboratory Activity
 
-###I. Learning Objectives
+### I. Learning Objectives
 
 At the end of this activity, students should be able to:
 
@@ -24,7 +24,7 @@ At the end of this activity, students should be able to:
 
 •	Manipulate Lists and Maps in Dart.
 
-###II. Development Environment
+### II. Development Environment
 
 Use any of the following development environments:
 
@@ -34,10 +34,10 @@ Use any of the following development environments:
 
 •	Flutter SDK (the Dart SDK is included)
 
-###III. Programming Activities
+### III. Programming Activities
 
 activity-3: Personal Information System
-
+	
 Create a Dart program that displays the following information:
 
 •	Student Name

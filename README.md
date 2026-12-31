@@ -13,8 +13,6 @@ Integrated Programming and Technologies explores programming concepts and modern
 - Emerging technologies
 - Problem-solving and real-world software projects
 
-## READ DART_ACTIVITIES.md
-
 ## Repository Purpose
 
 Use this repository to organize course activities and submissions. Depending on the assignment, work may include source code, documentation, configuration files, database scripts, test files, and project reports.
@@ -33,26 +31,28 @@ The repository structure will be expanded as course work is added. A typical lay
 
 Directories and naming conventions may vary based on instructor requirements.
 
-#EXAMPLE Sample Student README
-# Activity 01 – Dart Fundamentals
+## EXAMPLE README.md: student/00-9321-001/README.md
 
-## Student Information
+### Student Information
 - Student ID: 00-9321-001
 - Name: [Full Name]
 - Section: 9321-9320
 - Course: Integrated Programming and Technologies
 
-## Activity Information
+## EXAMPLE Activity: student/00-9321-001/Activities/activity-1.md
+
+### Activity Information
 - Activity: activity-1
 - Title: Dart Fundamentals
 - Submission date: YYYY-MM-DD
 
+## Grades can be viewed in the grading-results.md file with student grades for each activity.
 
 
 
-## GIT COMMANDS
+# GIT COMMANDS
 
-1. Clone the repository:
+## 1. Clone the repository:
 
    ```bash
    git clone https://github.com/hockie/9321-9320-AY2026-2027-1ST-SEM.git
@@ -60,14 +60,14 @@ Directories and naming conventions may vary based on instructor requirements.
    git switch -c student/your_student_id_number
    ```
 
-2. Start or continue an activity.
-   ## Work inside students/your_student_id_number/activity-01/
+## 2. Start or continue an activity.
+   ## Work inside students/your_student_id_number/activities/activity-01/
 ```bash
-git add students/your_student_id_number/activity-1/
+git add students/your_student_id_number/activities/activity-1/
 git commit -m "feat(activity-1): Flutter Installation and Setup in VS Code"
-git push -u origin student/your_student_id_number
+git push -u origin student/your_student_id_number/activities/
 ```
-3. Directory Structure
+## 3. Directory Structure
 ```bash
 IPT-9321-AY2026-2027-1STSEM/
 │
